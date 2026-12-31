@@ -1,4 +1,5 @@
 # tesseract-computer
 agent metaharness computer interface
 
-<img width="2502" height="1186" alt="image" src="https://github.com/user-attachments/assets/c2a0f191-25f1-483f-8afc-a4424271e8e2" />
+<img width="2672" height="762" alt="image" src="https://github.com/user-attachments/assets/23306739-413d-48f1-813b-665c145e4262" />
+
